@@ -1,0 +1,7 @@
+{
+  "name": "OmniChannel Helpdesk Portal",
+  "description": "A comprehensive IT service management portal with specialized views for Employees and IT Teams, featuring AI-assisted ticket categorization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
